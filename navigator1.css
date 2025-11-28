@@ -1,0 +1,73 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-image: url(gedagedi.png);
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 10px;
+    background-color: rgb(167, 195, 255);
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    top: 120px;
+}
+
+li{
+    float: left;
+}
+
+li a{
+    display: block;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    padding: 10px 16px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: rgb(139, 176, 255);
+    color: rgb(0, 71, 186);
+}
+
+div{
+    margin-top: 70px;
+    margin-left: 10px;
+}
+
+h2{
+   font-family: "abc";
+   color: rgb(34, 72, 154);
+   text-shadow: 2px 3px 5px rgb(0, 140, 255);
+}
+
+p{
+    font-weight: 1000;
+    color: rgb(12, 38, 94);
+    text-shadow: 2px 3px 5px rgb(0, 200, 255);
+    text-align: justify;
+    width: 1215px;
+}
+
+@font-face{
+    font-family: "abc";
+    src: url("CHALKBOARD.ttf");
+}
+
+li a.active{
+    background-color: rgb(71, 126, 243);
+    color: rgb(0, 30, 96);
+}
+
+.abc{
+    height: 385px;
+    width: 1254px;
+    background-color: rgba(185, 218, 255, 0.797);
+    border-radius: 20px;
+}
+
+.abc h2{
+    font-weight: bold;
+}
